@@ -50,7 +50,7 @@ return pd.DataFrame(columns=KOLOM_WAJIB)
 df = pd.concat(dfs, ignore_index=True)
 df['tanggal_dt'] = pd.to_datetime(df['tanggal'], dayfirst=True, errors='coerce')
 df['bulan'] = df['tanggal_dt'].dt.to_period('M').astype(str)
-for col in ['qty', 'harga_satuan', 'total_penjualan', 'biaya_satuan', 'total_biaya', 'margin_satuan', 'laba_bers
+for col in ['qty', 'harga_satuan', 'total_penjualan', 'biaya_satuan', 'total_biaya', 'margin_satuan', 'laba_bersih']
 if col in df.columns:
 df[col] = pd.to_numeric(df[col], errors='coerce').fillna(0)
 return df
