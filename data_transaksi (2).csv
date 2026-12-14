@@ -1,0 +1,1553 @@
+tanggal,no_transaksi,produk,kategori,kanal,qty,harga_satuan,total_penjualan,biaya_satuan,total_biaya,margin_satuan,laba_bersih,musim
+1/5/2026,MEI-001,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+1/5/2026,MEI-002,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+1/5/2026,MEI-003,Cappucino,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+1/5/2026,MEI-004,Taro Macchiato,Macchiato Series,Shopee,3,11000,33000,7000,21000,4000,12000,ramai
+1/5/2026,MEI-005,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+1/5/2026,MEI-006,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+1/5/2026,MEI-007,Teh Racik Original,Original,Langsung,8,3500,28000,3000,24000,500,4000,ramai
+1/5/2026,MEI-008,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+1/5/2026,MEI-009,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+1/5/2026,MEI-010,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+1/5/2026,MEI-011,Teh Racik Original,Original,Langsung,5,3500,17500,3000,15000,500,2500,ramai
+2/5/2026,MEI-012,Teh Racik Gula Stevia,Original,Langsung,2,5500,11000,5000,10000,500,1000,ramai
+2/5/2026,MEI-013,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+2/5/2026,MEI-014,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+2/5/2026,MEI-015,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+2/5/2026,MEI-016,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+2/5/2026,MEI-017,Manggo Tea,Fruit Tea Series,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+2/5/2026,MEI-018,Teh Racik Original,Original,Langsung,7,3500,24500,3000,21000,500,3500,ramai
+3/5/2026,MEI-019,Teh Racik Original,Original,Langsung,3,3500,10500,3000,9000,500,1500,ramai
+3/5/2026,MEI-020,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+3/5/2026,MEI-021,Red Velvet Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+3/5/2026,MEI-022,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+3/5/2026,MEI-023,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+3/5/2026,MEI-024,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+3/5/2026,MEI-025,Teh Racik Original,Original,Langsung,7,3500,24500,3000,21000,500,3500,ramai
+4/5/2026,MEI-026,Stroberry Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+4/5/2026,MEI-027,Honeydew Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+4/5/2026,MEI-028,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+4/5/2026,MEI-029,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/5/2026,MEI-030,Cappucino,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+4/5/2026,MEI-031,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+4/5/2026,MEI-032,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+4/5/2026,MEI-033,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/5/2026,MEI-034,Milo Coffee,Coffee Series,Shopee,4,11000,44000,8000,32000,3000,12000,ramai
+4/5/2026,MEI-035,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+4/5/2026,MEI-036,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+4/5/2026,MEI-037,Hazelnut Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+5/5/2026,MEI-038,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+5/5/2026,MEI-039,Sweet Taro,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+5/5/2026,MEI-040,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+5/5/2026,MEI-041,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+5/5/2026,MEI-042,Teh Racik Original,Original,Langsung,3,3500,10500,3000,9000,500,1500,ramai
+5/5/2026,MEI-043,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+6/5/2026,MEI-044,Avocado Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+6/5/2026,MEI-045,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+6/5/2026,MEI-046,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+6/5/2026,MEI-047,Apple Tea,Fruit Tea Series,Langsung,6,7000,42000,5000,30000,2000,12000,ramai
+6/5/2026,MEI-048,Teh Racik Gula Stevia,Original,Langsung,3,5500,16500,5000,15000,500,1500,ramai
+6/5/2026,MEI-049,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+6/5/2026,MEI-050,Manggo Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+6/5/2026,MEI-051,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+6/5/2026,MEI-052,Lychee Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+6/5/2026,MEI-053,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+6/5/2026,MEI-054,Apple Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+7/5/2026,MEI-055,Red Velvet Macchiato,Macchiato Series,Langsung,3,11000,33000,7000,21000,4000,12000,ramai
+7/5/2026,MEI-056,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+7/5/2026,MEI-057,Cookies & Cream,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+7/5/2026,MEI-058,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/5/2026,MEI-059,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+7/5/2026,MEI-060,Cappucino,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+7/5/2026,MEI-061,Apple Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+7/5/2026,MEI-062,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+8/5/2026,MEI-063,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+8/5/2026,MEI-064,Lychee Tea,Fruit Tea Series,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+8/5/2026,MEI-065,Teh Racik Original,Original,Langsung,4,3500,14000,3000,12000,500,2000,ramai
+8/5/2026,MEI-066,Coffee Latte,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+8/5/2026,MEI-067,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+9/5/2026,MEI-068,Chocolate Hazelnut,Sweet Creamy,Shopee,3,9000,27000,5500,16500,3500,10500,ramai
+9/5/2026,MEI-069,Teh Racik Gula Stevia,Original,Langsung,2,5500,11000,5000,10000,500,1000,ramai
+9/5/2026,MEI-070,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+9/5/2026,MEI-071,Cappucino,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+9/5/2026,MEI-072,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+9/5/2026,MEI-073,Sweet Taro,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+10/5/2026,MEI-074,Teh Hijau,Ndheso Tea Aromatik Series,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+10/5/2026,MEI-075,Teh Racik Original,Original,Langsung,5,3500,17500,3000,15000,500,2500,ramai
+10/5/2026,MEI-076,Honeydew Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+10/5/2026,MEI-077,Americano Coffee,Original,Shopee,2,7000,14000,5000,10000,2000,4000,ramai
+10/5/2026,MEI-078,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+10/5/2026,MEI-079,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+10/5/2026,MEI-080,Americano Coffee,Original,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+10/5/2026,MEI-081,Taro Macchiato,Macchiato Series,Langsung,3,11000,33000,7000,21000,4000,12000,ramai
+11/5/2026,MEI-082,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+11/5/2026,MEI-083,Lychee Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+11/5/2026,MEI-084,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+11/5/2026,MEI-085,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+11/5/2026,MEI-086,Sweet Taro,Sweet Creamy,Langsung,5,9000,45000,5500,27500,3500,17500,ramai
+11/5/2026,MEI-087,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+11/5/2026,MEI-088,Teh Krampul Gula Stevia,Original,Langsung,2,6000,12000,6200,12400,-200,-400,ramai
+11/5/2026,MEI-089,Stroberry Tea,Fruit Tea Series,Shopee,6,7000,42000,5000,30000,2000,12000,ramai
+11/5/2026,MEI-090,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+11/5/2026,MEI-091,Milo Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+12/5/2026,MEI-092,Teh Krampul,Original,Langsung,10,4500,45000,4300,43000,200,2000,ramai
+12/5/2026,MEI-093,Teh Krampul Gula Stevia,Original,Langsung,3,6000,18000,6200,18600,-200,-600,ramai
+12/5/2026,MEI-094,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+12/5/2026,MEI-095,Cappucino,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+12/5/2026,MEI-096,Teh Racik Original,Original,Langsung,3,3500,10500,3000,9000,500,1500,ramai
+12/5/2026,MEI-097,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+12/5/2026,MEI-098,Avocado Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+12/5/2026,MEI-099,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+13/5/2026,MEI-100,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+13/5/2026,MEI-101,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+13/5/2026,MEI-102,Lychee Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+13/5/2026,MEI-103,Caramel Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+13/5/2026,MEI-104,Teh Racik Original,Original,Langsung,4,3500,14000,3000,12000,500,2000,ramai
+13/5/2026,MEI-105,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Shopee,5,5000,25000,4000,20000,1000,5000,ramai
+13/5/2026,MEI-106,Milo Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+13/5/2026,MEI-107,Teh Krampul,Original,Langsung,15,4500,67500,4300,64500,200,3000,ramai
+13/5/2026,MEI-108,Red Velvet Macchiato,Macchiato Series,Shopee,1,11000,11000,7000,7000,4000,4000,ramai
+14/5/2026,MEI-109,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+14/5/2026,MEI-110,Teh Racik Gula Stevia,Original,Langsung,3,5500,16500,5000,15000,500,1500,ramai
+14/5/2026,MEI-111,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+14/5/2026,MEI-112,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+14/5/2026,MEI-113,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+14/5/2026,MEI-114,Teh Racik Gula Stevia,Original,Langsung,1,5500,5500,5000,5000,500,500,ramai
+14/5/2026,MEI-115,Honeydew Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+14/5/2026,MEI-116,Teh Racik Original,Original,Langsung,4,3500,14000,3000,12000,500,2000,ramai
+14/5/2026,MEI-117,Taro Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+14/5/2026,MEI-118,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+14/5/2026,MEI-119,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+14/5/2026,MEI-120,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+15/5/2026,MEI-121,Stroberry Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+15/5/2026,MEI-122,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+15/5/2026,MEI-123,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+15/5/2026,MEI-124,Summer Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+15/5/2026,MEI-125,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+15/5/2026,MEI-126,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+15/5/2026,MEI-127,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/5/2026,MEI-128,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+15/5/2026,MEI-129,Milo Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+16/5/2026,MEI-130,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+16/5/2026,MEI-131,Hazelnut Coffee,Coffee Series,Shopee,3,11000,33000,8000,24000,3000,9000,ramai
+16/5/2026,MEI-132,Cappucino,Sweet Creamy,Shopee,5,9000,45000,5500,27500,3500,17500,ramai
+16/5/2026,MEI-133,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+16/5/2026,MEI-134,Happy Soda,Soda Series,Langsung,2,10000,20000,9000,18000,1000,2000,ramai
+16/5/2026,MEI-135,Chocolate Hazelnut,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+16/5/2026,MEI-136,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+16/5/2026,MEI-137,Ocean Tears,Soda Series,Langsung,2,10000,20000,9000,18000,1000,2000,ramai
+16/5/2026,MEI-138,Blueberry Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+16/5/2026,MEI-139,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+16/5/2026,MEI-140,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+17/5/2026,MEI-141,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+17/5/2026,MEI-142,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+17/5/2026,MEI-143,Hazelnut Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+17/5/2026,MEI-144,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+17/5/2026,MEI-145,Pasionfruit Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+17/5/2026,MEI-146,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+17/5/2026,MEI-147,Teh Racik Gula Stevia,Original,Langsung,3,5500,16500,5000,15000,500,1500,ramai
+17/5/2026,MEI-148,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+17/5/2026,MEI-149,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+17/5/2026,MEI-150,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+17/5/2026,MEI-151,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+17/5/2026,MEI-152,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/5/2026,MEI-153,Teh Racik Original,Original,Langsung,3,3500,10500,3000,9000,500,1500,ramai
+18/5/2026,MEI-154,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+18/5/2026,MEI-155,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+18/5/2026,MEI-156,Manggo Tea,Fruit Tea Series,Shopee,2,7000,14000,5000,10000,2000,4000,ramai
+18/5/2026,MEI-157,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/5/2026,MEI-158,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+18/5/2026,MEI-159,Teh Racik Gula Stevia,Original,Shopee,2,5500,11000,5000,10000,500,1000,ramai
+18/5/2026,MEI-160,Lychee Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+19/5/2026,MEI-161,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/5/2026,MEI-162,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+19/5/2026,MEI-163,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+19/5/2026,MEI-164,Blueberry Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+19/5/2026,MEI-165,Teh Krampul Gula Stevia,Original,Langsung,4,6000,24000,6200,24800,-200,-800,ramai
+19/5/2026,MEI-166,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+19/5/2026,MEI-167,Teh Racik Original,Original,Langsung,3,3500,10500,3000,9000,500,1500,ramai
+20/5/2026,MEI-168,Lychee Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+20/5/2026,MEI-169,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+20/5/2026,MEI-170,Americano Coffee,Original,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+20/5/2026,MEI-171,Ocean Tears,Soda Series,Shopee,2,10000,20000,9000,18000,1000,2000,ramai
+20/5/2026,MEI-172,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+20/5/2026,MEI-173,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+20/5/2026,MEI-174,Cappucino Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+20/5/2026,MEI-175,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+20/5/2026,MEI-176,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+21/5/2026,MEI-177,Teh Racik Gula Stevia,Original,Langsung,1,5500,5500,5000,5000,500,500,ramai
+21/5/2026,MEI-178,Red Velvet,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+21/5/2026,MEI-179,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+21/5/2026,MEI-180,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+21/5/2026,MEI-181,Happy Soda,Soda Series,Langsung,2,10000,20000,9000,18000,1000,2000,ramai
+21/5/2026,MEI-182,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+21/5/2026,MEI-183,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+21/5/2026,MEI-184,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+22/5/2026,MEI-185,Manggo Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+22/5/2026,MEI-186,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+22/5/2026,MEI-187,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+22/5/2026,MEI-188,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+22/5/2026,MEI-189,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+22/5/2026,MEI-190,Cappucino Macchiato,Macchiato Series,Langsung,5,11000,55000,7000,35000,4000,20000,ramai
+22/5/2026,MEI-191,Choco Macchiato,Macchiato Series,Shopee,3,11000,33000,7000,21000,4000,12000,ramai
+22/5/2026,MEI-192,Cappucino Macchiato,Macchiato Series,Langsung,3,11000,33000,7000,21000,4000,12000,ramai
+22/5/2026,MEI-193,Teh Hijau,Ndheso Tea Aromatik Series,Shopee,3,5000,15000,4000,12000,1000,3000,ramai
+22/5/2026,MEI-194,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+23/5/2026,MEI-195,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+23/5/2026,MEI-196,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+23/5/2026,MEI-197,Manggo Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+23/5/2026,MEI-198,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+23/5/2026,MEI-199,Avocado Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+23/5/2026,MEI-200,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+23/5/2026,MEI-201,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+23/5/2026,MEI-202,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+23/5/2026,MEI-203,Cappucino,Sweet Creamy,Shopee,5,9000,45000,5500,27500,3500,17500,ramai
+23/5/2026,MEI-204,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+23/5/2026,MEI-205,Manggo Soda,Soda Series,Langsung,2,10000,20000,9000,18000,1000,2000,ramai
+23/5/2026,MEI-206,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+24/5/2026,MEI-207,Taro Macchiato,Macchiato Series,Langsung,3,11000,33000,7000,21000,4000,12000,ramai
+24/5/2026,MEI-208,Red Velvet Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+24/5/2026,MEI-209,Stroberry Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+24/5/2026,MEI-210,Cookies & Cream,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+24/5/2026,MEI-211,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+24/5/2026,MEI-212,Stroberry Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+24/5/2026,MEI-213,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+24/5/2026,MEI-214,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+24/5/2026,MEI-215,Americano Coffee,Original,Shopee,3,7000,21000,5000,15000,2000,6000,ramai
+24/5/2026,MEI-216,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+24/5/2026,MEI-217,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+25/5/2026,MEI-218,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+25/5/2026,MEI-219,Apple Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+25/5/2026,MEI-220,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+25/5/2026,MEI-221,Lychee Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+25/5/2026,MEI-222,Taro Macchiato,Macchiato Series,Shopee,3,11000,33000,7000,21000,4000,12000,ramai
+25/5/2026,MEI-223,Lychee Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+25/5/2026,MEI-224,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+25/5/2026,MEI-225,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+26/5/2026,MEI-226,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+26/5/2026,MEI-227,Teh Racik Original,Original,Langsung,1,3500,3500,3000,3000,500,500,ramai
+26/5/2026,MEI-228,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+26/5/2026,MEI-229,Blueberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+26/5/2026,MEI-230,Blueberry Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+26/5/2026,MEI-231,Teh Bunga Telang,Ndheso Tea Aromatik Series,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+26/5/2026,MEI-232,Happy Soda,Soda Series,Langsung,3,10000,30000,9000,27000,1000,3000,ramai
+27/5/2026,MEI-233,Lychee Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+27/5/2026,MEI-234,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+27/5/2026,MEI-235,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+27/5/2026,MEI-236,Teh Hijau,Ndheso Tea Aromatik Series,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+27/5/2026,MEI-237,Manggo Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+27/5/2026,MEI-238,Milo Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+27/5/2026,MEI-239,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+27/5/2026,MEI-240,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+27/5/2026,MEI-241,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+28/5/2026,MEI-242,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+28/5/2026,MEI-243,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+28/5/2026,MEI-244,Red Velvet Macchiato,Macchiato Series,Shopee,1,11000,11000,7000,7000,4000,4000,ramai
+28/5/2026,MEI-245,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+28/5/2026,MEI-246,Teh Racik Original,Original,Langsung,35,3500,122500,3000,105000,500,17500,ramai
+28/5/2026,MEI-247,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+28/5/2026,MEI-248,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+28/5/2026,MEI-249,Cappucino Boba Tapioka,Sweet Creamy,Shopee,2,11000,22000,7000,14000,4000,8000,ramai
+29/5/2026,MEI-250,Manggo Soda,Soda Series,Shopee,1,10000,10000,9000,9000,1000,1000,ramai
+29/5/2026,MEI-251,Cappucino Boba Tapioka,Sweet Creamy,Shopee,1,11000,11000,7000,7000,4000,4000,ramai
+29/5/2026,MEI-252,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+29/5/2026,MEI-253,Red Velvet Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+29/5/2026,MEI-254,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+29/5/2026,MEI-255,Ocean Tears,Soda Series,Shopee,1,10000,10000,9000,9000,1000,1000,ramai
+29/5/2026,MEI-256,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+29/5/2026,MEI-257,Americano Coffee,Original,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+29/5/2026,MEI-258,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+29/5/2026,MEI-259,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+30/5/2026,MEI-260,Teh Bunga Telang,Ndheso Tea Aromatik Series,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+30/5/2026,MEI-261,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+30/5/2026,MEI-262,Pasionfruit Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+30/5/2026,MEI-263,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+30/5/2026,MEI-264,Cappucino Boba Tapioka,Sweet Creamy,Langsung,3,11000,33000,7000,21000,4000,12000,ramai
+30/5/2026,MEI-265,Avocado Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+30/5/2026,MEI-266,Teh Racik Original,Original,Langsung,25,3500,87500,3000,75000,500,12500,ramai
+30/5/2026,MEI-267,Manggo Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+30/5/2026,MEI-268,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+30/5/2026,MEI-269,Teh Hijau,Ndheso Tea Aromatik Series,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+30/5/2026,MEI-270,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+30/5/2026,MEI-271,Sweet Taro,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+31/5/2026,MEI-272,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+31/5/2026,MEI-273,Manggo Soda,Soda Series,Shopee,2,10000,20000,9000,18000,1000,2000,ramai
+31/5/2026,MEI-274,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+31/5/2026,MEI-275,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+31/5/2026,MEI-276,Lychee Soda,Soda Series,Shopee,2,10000,20000,9000,18000,1000,2000,ramai
+31/5/2026,MEI-277,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+31/5/2026,MEI-278,Manggo Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+31/5/2026,MEI-279,Chocolate Hazelnut,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+31/5/2026,MEI-280,Pasionfruit Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+31/5/2026,MEI-281,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+31/5/2026,MEI-282,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+1/6/2026,JUN-001,Teh Racik Original,Original,Langsung,106,3500,371000,3000,318000,500,53000,ramai
+1/6/2026,JUN-002,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+1/6/2026,JUN-003,Red Velvet Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+1/6/2026,JUN-004,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+1/6/2026,JUN-005,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+1/6/2026,JUN-006,Manggo Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+1/6/2026,JUN-007,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,3,6000,18000,6000,18000,0,0,ramai
+1/6/2026,JUN-008,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+2/6/2026,JUN-009,Teh Racik Original,Original,Langsung,33,3500,115500,3000,99000,500,16500,ramai
+2/6/2026,JUN-010,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+2/6/2026,JUN-011,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/6/2026,JUN-012,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/6/2026,JUN-013,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/6/2026,JUN-014,Manggo Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+2/6/2026,JUN-015,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+2/6/2026,JUN-016,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+3/6/2026,JUN-017,Teh Racik Original,Original,Langsung,61,3500,213500,3000,183000,500,30500,ramai
+3/6/2026,JUN-018,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+3/6/2026,JUN-019,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+3/6/2026,JUN-020,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+3/6/2026,JUN-021,Teh Krampul,Original,Langsung,15,4500,67500,4300,64500,200,3000,ramai
+4/6/2026,JUN-022,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+4/6/2026,JUN-023,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/6/2026,JUN-024,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/6/2026,JUN-025,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+4/6/2026,JUN-026,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/6/2026,JUN-027,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+4/6/2026,JUN-028,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+5/6/2026,JUN-029,Teh Racik Original,Original,Langsung,69,3500,241500,3000,207000,500,34500,ramai
+5/6/2026,JUN-030,Es Jeruk,Original,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+5/6/2026,JUN-031,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+5/6/2026,JUN-032,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+5/6/2026,JUN-033,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+5/6/2026,JUN-034,Lychee Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+6/6/2026,JUN-035,Teh Racik Original,Original,Langsung,33,3500,115500,3000,99000,500,16500,ramai
+6/6/2026,JUN-036,Es Jeruk,Original,Langsung,11,5000,55000,4000,44000,1000,11000,ramai
+6/6/2026,JUN-037,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+6/6/2026,JUN-038,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+6/6/2026,JUN-039,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+7/6/2026,JUN-040,Teh Racik Original,Original,Langsung,32,3500,112000,3000,96000,500,16000,ramai
+7/6/2026,JUN-041,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+7/6/2026,JUN-042,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+7/6/2026,JUN-043,Milo Coffee,Coffee Series,Shopee,2,11000,22000,8000,16000,3000,6000,ramai
+7/6/2026,JUN-044,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+7/6/2026,JUN-045,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+7/6/2026,JUN-046,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+8/6/2026,JUN-047,Teh Racik Original,Original,Langsung,57,3500,199500,3000,171000,500,28500,ramai
+8/6/2026,JUN-048,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+8/6/2026,JUN-049,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+8/6/2026,JUN-050,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+8/6/2026,JUN-051,Chocolate Hazelnut,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+8/6/2026,JUN-052,Hazelnut Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+8/6/2026,JUN-053,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+8/6/2026,JUN-054,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+8/6/2026,JUN-055,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+8/6/2026,JUN-056,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+8/6/2026,JUN-057,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+9/6/2026,JUN-058,Teh Racik Original,Original,Langsung,59,3500,206500,3000,177000,500,29500,ramai
+9/6/2026,JUN-059,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+9/6/2026,JUN-060,Cappucino Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+9/6/2026,JUN-061,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+9/6/2026,JUN-062,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/6/2026,JUN-063,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+9/6/2026,JUN-064,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/6/2026,JUN-065,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+9/6/2026,JUN-066,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+9/6/2026,JUN-067,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+9/6/2026,JUN-068,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+10/6/2026,JUN-069,Teh Racik Original,Original,Langsung,29,3500,101500,3000,87000,500,14500,ramai
+10/6/2026,JUN-070,Teh Racik Original,Original,Shopee,8,3500,28000,3000,24000,500,4000,ramai
+10/6/2026,JUN-071,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+10/6/2026,JUN-072,Cappucino,Sweet Creamy,Langsung,4,9000,36000,5500,22000,3500,14000,ramai
+10/6/2026,JUN-073,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+10/6/2026,JUN-074,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+10/6/2026,JUN-075,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+10/6/2026,JUN-076,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/6/2026,JUN-077,Lychee Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+10/6/2026,JUN-078,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+11/6/2026,JUN-079,Teh Racik Original,Original,Langsung,38,3500,133000,3000,114000,500,19000,ramai
+11/6/2026,JUN-080,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+11/6/2026,JUN-081,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+11/6/2026,JUN-082,Cookies & Cream,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+11/6/2026,JUN-083,Avocado Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+11/6/2026,JUN-084,Cappucino Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+11/6/2026,JUN-085,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+11/6/2026,JUN-086,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+11/6/2026,JUN-087,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+12/6/2026,JUN-088,Teh Racik Original,Original,Langsung,51,3500,178500,3000,153000,500,25500,ramai
+12/6/2026,JUN-089,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+12/6/2026,JUN-090,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/6/2026,JUN-091,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+12/6/2026,JUN-092,Sweet Taro,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+12/6/2026,JUN-093,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+12/6/2026,JUN-094,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/6/2026,JUN-095,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+12/6/2026,JUN-096,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+13/6/2026,JUN-097,Teh Racik Original,Original,Langsung,77,3500,269500,3000,231000,500,38500,ramai
+13/6/2026,JUN-098,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+13/6/2026,JUN-099,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+13/6/2026,JUN-100,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+13/6/2026,JUN-101,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+14/6/2026,JUN-102,Teh Racik Original,Original,Langsung,87,3500,304500,3000,261000,500,43500,ramai
+14/6/2026,JUN-103,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+14/6/2026,JUN-104,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+14/6/2026,JUN-105,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+14/6/2026,JUN-106,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+14/6/2026,JUN-107,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+14/6/2026,JUN-108,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+14/6/2026,JUN-109,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+15/6/2026,JUN-110,Teh Racik Original,Original,Langsung,87,3500,304500,3000,261000,500,43500,ramai
+15/6/2026,JUN-111,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+15/6/2026,JUN-112,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+15/6/2026,JUN-113,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/6/2026,JUN-114,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+15/6/2026,JUN-115,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/6/2026,JUN-116,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+16/6/2026,JUN-117,Teh Racik Original,Original,Langsung,58,3500,203000,3000,174000,500,29000,ramai
+16/6/2026,JUN-118,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+16/6/2026,JUN-119,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+16/6/2026,JUN-120,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/6/2026,JUN-121,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/6/2026,JUN-122,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/6/2026,JUN-123,Teh Krampul,Original,Langsung,18,4500,81000,4300,77400,200,3600,ramai
+16/6/2026,JUN-124,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+16/6/2026,JUN-125,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+16/6/2026,JUN-126,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+17/6/2026,JUN-127,Teh Racik Original,Original,Langsung,70,3500,245000,3000,210000,500,35000,ramai
+17/6/2026,JUN-128,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+17/6/2026,JUN-129,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+17/6/2026,JUN-130,Milo Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+17/6/2026,JUN-131,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+17/6/2026,JUN-132,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/6/2026,JUN-133,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/6/2026,JUN-134,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+17/6/2026,JUN-135,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+17/6/2026,JUN-136,Teh Krampul,Original,Langsung,6,4500,27000,4300,25800,200,1200,ramai
+17/6/2026,JUN-137,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+17/6/2026,JUN-138,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+17/6/2026,JUN-139,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/6/2026,JUN-140,Teh Racik Original,Original,Langsung,38,3500,133000,3000,114000,500,19000,ramai
+18/6/2026,JUN-141,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+18/6/2026,JUN-142,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/6/2026,JUN-143,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/6/2026,JUN-144,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/6/2026,JUN-145,Cappucino Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+18/6/2026,JUN-146,Cappucino Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+18/6/2026,JUN-147,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+18/6/2026,JUN-148,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/6/2026,JUN-149,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/6/2026,JUN-150,Teh Racik Original,Original,Langsung,35,3500,122500,3000,105000,500,17500,ramai
+19/6/2026,JUN-151,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+19/6/2026,JUN-152,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+19/6/2026,JUN-153,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+19/6/2026,JUN-154,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/6/2026,JUN-155,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/6/2026,JUN-156,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+20/6/2026,JUN-157,Teh Racik Original,Original,Langsung,27,3500,94500,3000,81000,500,13500,ramai
+20/6/2026,JUN-158,Es Jeruk,Original,Shopee,8,5000,40000,4000,32000,1000,8000,ramai
+20/6/2026,JUN-159,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/6/2026,JUN-160,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/6/2026,JUN-161,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+20/6/2026,JUN-162,Teh Krampul,Original,Langsung,9,4500,40500,4300,38700,200,1800,ramai
+20/6/2026,JUN-163,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+21/6/2026,JUN-164,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+21/6/2026,JUN-165,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+21/6/2026,JUN-166,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+21/6/2026,JUN-167,Thai Tea,Sweet Creamy,Shopee,2,9000,18000,5500,11000,3500,7000,ramai
+21/6/2026,JUN-168,Green Tea,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+21/6/2026,JUN-169,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+21/6/2026,JUN-170,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+22/6/2026,JUN-171,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+22/6/2026,JUN-172,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+22/6/2026,JUN-173,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+22/6/2026,JUN-174,Teh Tarik,Sweet Creamy,Shopee,2,9000,18000,5500,11000,3500,7000,ramai
+22/6/2026,JUN-175,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+22/6/2026,JUN-176,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+22/6/2026,JUN-177,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+23/6/2026,JUN-178,Teh Racik Original,Original,Langsung,64,3500,224000,3000,192000,500,32000,ramai
+23/6/2026,JUN-179,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+23/6/2026,JUN-180,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/6/2026,JUN-181,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+23/6/2026,JUN-182,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/6/2026,JUN-183,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/6/2026,JUN-184,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+23/6/2026,JUN-185,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+23/6/2026,JUN-186,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/6/2026,JUN-187,Teh Racik Original,Original,Langsung,63,3500,220500,3000,189000,500,31500,ramai
+24/6/2026,JUN-188,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/6/2026,JUN-189,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+24/6/2026,JUN-190,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+24/6/2026,JUN-191,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/6/2026,JUN-192,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+24/6/2026,JUN-193,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+24/6/2026,JUN-194,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+24/6/2026,JUN-195,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+24/6/2026,JUN-196,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+25/6/2026,JUN-197,Teh Racik Original,Original,Langsung,32,3500,112000,3000,96000,500,16000,ramai
+25/6/2026,JUN-198,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+25/6/2026,JUN-199,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+25/6/2026,JUN-200,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+25/6/2026,JUN-201,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+26/6/2026,JUN-202,Teh Racik Original,Original,Langsung,37,3500,129500,3000,111000,500,18500,ramai
+26/6/2026,JUN-203,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+26/6/2026,JUN-204,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+26/6/2026,JUN-205,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+26/6/2026,JUN-206,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+27/6/2026,JUN-207,Teh Racik Original,Original,Langsung,43,3500,150500,3000,129000,500,21500,ramai
+27/6/2026,JUN-208,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+27/6/2026,JUN-209,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+27/6/2026,JUN-210,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+27/6/2026,JUN-211,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+27/6/2026,JUN-212,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+27/6/2026,JUN-213,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+27/6/2026,JUN-214,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+27/6/2026,JUN-215,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+28/6/2026,JUN-216,Teh Racik Original,Original,Langsung,43,3500,150500,3000,129000,500,21500,ramai
+28/6/2026,JUN-217,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+28/6/2026,JUN-218,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+28/6/2026,JUN-219,Cappucino Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+28/6/2026,JUN-220,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+28/6/2026,JUN-221,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+28/6/2026,JUN-222,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+29/6/2026,JUN-223,Teh Racik Original,Original,Langsung,31,3500,108500,3000,93000,500,15500,ramai
+29/6/2026,JUN-224,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+29/6/2026,JUN-225,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+29/6/2026,JUN-226,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+29/6/2026,JUN-227,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+29/6/2026,JUN-228,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+29/6/2026,JUN-229,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+30/6/2026,JUN-230,Teh Racik Original,Original,Langsung,10,3500,35000,3000,30000,500,5000,ramai
+30/6/2026,JUN-231,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+30/6/2026,JUN-232,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+1/7/2026,JUL-001,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+1/7/2026,JUL-002,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+1/7/2026,JUL-003,Teh Krampul,Original,Langsung,12,4500,54000,4300,51600,200,2400,ramai
+1/7/2026,JUL-004,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+1/7/2026,JUL-005,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+1/7/2026,JUL-006,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Shopee,3,5000,15000,4000,12000,1000,3000,ramai
+1/7/2026,JUL-007,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+2/7/2026,JUL-008,Teh Racik Original,Original,Langsung,39,3500,136500,3000,117000,500,19500,ramai
+2/7/2026,JUL-009,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+2/7/2026,JUL-010,Teh Krampul,Original,Langsung,15,4500,67500,4300,64500,200,3000,ramai
+2/7/2026,JUL-011,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+2/7/2026,JUL-012,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+2/7/2026,JUL-013,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+2/7/2026,JUL-014,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+2/7/2026,JUL-015,Teh Racik Gula Stevia,Original,Langsung,3,5500,16500,5000,15000,500,1500,ramai
+2/7/2026,JUL-016,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+3/7/2026,JUL-017,Teh Racik Original,Original,Langsung,87,3500,304500,3000,261000,500,43500,ramai
+3/7/2026,JUL-018,Teh Racik Original,Original,Shopee,10,3500,35000,3000,30000,500,5000,ramai
+3/7/2026,JUL-019,Teh Krampul,Original,Langsung,19,4500,85500,4300,81700,200,3800,ramai
+3/7/2026,JUL-020,Teh Krampul,Original,Shopee,5,4500,22500,4300,21500,200,1000,ramai
+3/7/2026,JUL-021,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+3/7/2026,JUL-022,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+3/7/2026,JUL-023,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+3/7/2026,JUL-024,Honeydew Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+3/7/2026,JUL-025,Apple Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+3/7/2026,JUL-026,Red Velvet,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+4/7/2026,JUL-027,Teh Racik Original,Original,Langsung,85,3500,297500,3000,255000,500,42500,ramai
+4/7/2026,JUL-028,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+4/7/2026,JUL-029,Teh Krampul,Original,Langsung,17,4500,76500,4300,73100,200,3400,ramai
+4/7/2026,JUL-030,Teh Krampul,Original,Shopee,4,4500,18000,4300,17200,200,800,ramai
+4/7/2026,JUL-031,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+4/7/2026,JUL-032,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+4/7/2026,JUL-033,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+4/7/2026,JUL-034,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+4/7/2026,JUL-035,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+4/7/2026,JUL-036,Pasionfruit Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+5/7/2026,JUL-037,Teh Racik Original,Original,Langsung,64,3500,224000,3000,192000,500,32000,ramai
+5/7/2026,JUL-038,Teh Racik Original,Original,Shopee,13,3500,45500,3000,39000,500,6500,ramai
+5/7/2026,JUL-039,Teh Krampul,Original,Langsung,15,4500,67500,4300,64500,200,3000,ramai
+5/7/2026,JUL-040,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+5/7/2026,JUL-041,Americano Coffee,Original,Langsung,6,7000,42000,5000,30000,2000,12000,ramai
+5/7/2026,JUL-042,Americano Coffee,Original,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+5/7/2026,JUL-043,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+5/7/2026,JUL-044,Summer Soda,Soda Series,Langsung,3,10000,30000,9000,27000,1000,3000,ramai
+6/7/2026,JUL-045,Teh Racik Original,Original,Langsung,40,3500,140000,3000,120000,500,20000,ramai
+6/7/2026,JUL-046,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+6/7/2026,JUL-047,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+6/7/2026,JUL-048,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+6/7/2026,JUL-049,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+6/7/2026,JUL-050,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+6/7/2026,JUL-051,Teh Racik Gula Stevia,Original,Langsung,2,5500,11000,5000,10000,500,1000,ramai
+6/7/2026,JUL-052,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Shopee,4,5000,20000,4000,16000,1000,4000,ramai
+6/7/2026,JUL-053,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+6/7/2026,JUL-054,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+7/7/2026,JUL-055,Teh Racik Original,Original,Langsung,45,3500,157500,3000,135000,500,22500,ramai
+7/7/2026,JUL-056,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+7/7/2026,JUL-057,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+7/7/2026,JUL-058,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+7/7/2026,JUL-059,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/7/2026,JUL-060,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,5,6000,30000,6000,30000,0,0,ramai
+7/7/2026,JUL-061,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/7/2026,JUL-062,Blueberry Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+7/7/2026,JUL-063,Apple Tea,Fruit Tea Series,Shopee,3,7000,21000,5000,15000,2000,6000,ramai
+7/7/2026,JUL-064,Thai Tea,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+8/7/2026,JUL-065,Teh Racik Original,Original,Langsung,45,3500,157500,3000,135000,500,22500,ramai
+8/7/2026,JUL-066,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+8/7/2026,JUL-067,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+8/7/2026,JUL-068,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+8/7/2026,JUL-069,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+8/7/2026,JUL-070,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+8/7/2026,JUL-071,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+8/7/2026,JUL-072,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+8/7/2026,JUL-073,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+8/7/2026,JUL-074,Milo Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+9/7/2026,JUL-075,Teh Racik Original,Original,Langsung,40,3500,140000,3000,120000,500,20000,ramai
+9/7/2026,JUL-076,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+9/7/2026,JUL-077,Teh Krampul,Original,Langsung,6,4500,27000,4300,25800,200,1200,ramai
+9/7/2026,JUL-078,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+9/7/2026,JUL-079,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+9/7/2026,JUL-080,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+9/7/2026,JUL-081,Honeydew Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+9/7/2026,JUL-082,Blueberry Tea,Fruit Tea Series,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+9/7/2026,JUL-083,Sweet Taro,Sweet Creamy,Shopee,2,9000,18000,5500,11000,3500,7000,ramai
+9/7/2026,JUL-084,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/7/2026,JUL-085,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+10/7/2026,JUL-086,Teh Racik Original,Original,Langsung,98,3500,343000,3000,294000,500,49000,ramai
+10/7/2026,JUL-087,Teh Racik Original,Original,Shopee,7,3500,24500,3000,21000,500,3500,ramai
+10/7/2026,JUL-088,Teh Krampul,Original,Langsung,18,4500,81000,4300,77400,200,3600,ramai
+10/7/2026,JUL-089,Teh Krampul,Original,Shopee,5,4500,22500,4300,21500,200,1000,ramai
+10/7/2026,JUL-090,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+10/7/2026,JUL-091,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+10/7/2026,JUL-092,Teh Racik Gula Stevia,Original,Langsung,2,5500,11000,5000,10000,500,1000,ramai
+10/7/2026,JUL-093,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+11/7/2026,JUL-094,Teh Racik Original,Original,Langsung,86,3500,301000,3000,258000,500,43000,ramai
+11/7/2026,JUL-095,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+11/7/2026,JUL-096,Teh Krampul,Original,Langsung,9,4500,40500,4300,38700,200,1800,ramai
+11/7/2026,JUL-097,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+11/7/2026,JUL-098,Es Jeruk,Original,Langsung,10,5000,50000,4000,40000,1000,10000,ramai
+11/7/2026,JUL-099,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+11/7/2026,JUL-100,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+12/7/2026,JUL-101,Teh Racik Original,Original,Langsung,69,3500,241500,3000,207000,500,34500,ramai
+12/7/2026,JUL-102,Teh Racik Original,Original,Shopee,7,3500,24500,3000,21000,500,3500,ramai
+12/7/2026,JUL-103,Teh Krampul,Original,Langsung,17,4500,76500,4300,73100,200,3400,ramai
+12/7/2026,JUL-104,Teh Krampul,Original,Shopee,5,4500,22500,4300,21500,200,1000,ramai
+12/7/2026,JUL-105,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+12/7/2026,JUL-106,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+12/7/2026,JUL-107,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+12/7/2026,JUL-108,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,4,6000,24000,6000,24000,0,0,ramai
+12/7/2026,JUL-109,Pasionfruit Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+12/7/2026,JUL-110,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+13/7/2026,JUL-111,Teh Racik Original,Original,Langsung,60,3500,210000,3000,180000,500,30000,ramai
+13/7/2026,JUL-112,Teh Racik Original,Original,Shopee,4,3500,14000,3000,12000,500,2000,ramai
+13/7/2026,JUL-113,Teh Krampul,Original,Langsung,13,4500,58500,4300,55900,200,2600,ramai
+13/7/2026,JUL-114,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+13/7/2026,JUL-115,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+13/7/2026,JUL-116,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+13/7/2026,JUL-117,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+13/7/2026,JUL-118,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+13/7/2026,JUL-119,Apple Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+14/7/2026,JUL-120,Teh Racik Original,Original,Langsung,41,3500,143500,3000,123000,500,20500,ramai
+14/7/2026,JUL-121,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+14/7/2026,JUL-122,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+14/7/2026,JUL-123,Teh Krampul,Original,Shopee,7,4500,31500,4300,30100,200,1400,ramai
+14/7/2026,JUL-124,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+14/7/2026,JUL-125,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+14/7/2026,JUL-126,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+15/7/2026,JUL-127,Teh Racik Original,Original,Langsung,47,3500,164500,3000,141000,500,23500,ramai
+15/7/2026,JUL-128,Teh Racik Original,Original,Shopee,4,3500,14000,3000,12000,500,2000,ramai
+15/7/2026,JUL-129,Teh Krampul,Original,Langsung,13,4500,58500,4300,55900,200,2600,ramai
+15/7/2026,JUL-130,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+15/7/2026,JUL-131,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+15/7/2026,JUL-132,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+15/7/2026,JUL-133,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,3,6000,18000,6000,18000,0,0,ramai
+15/7/2026,JUL-134,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+16/7/2026,JUL-135,Teh Racik Original,Original,Langsung,58,3500,203000,3000,174000,500,29000,ramai
+16/7/2026,JUL-136,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+16/7/2026,JUL-137,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+16/7/2026,JUL-138,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+16/7/2026,JUL-139,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+16/7/2026,JUL-140,Americano Coffee,Original,Shopee,2,7000,14000,5000,10000,2000,4000,ramai
+16/7/2026,JUL-141,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,5,6000,30000,6000,30000,0,0,ramai
+16/7/2026,JUL-142,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+17/7/2026,JUL-143,Teh Racik Original,Original,Langsung,72,3500,252000,3000,216000,500,36000,ramai
+17/7/2026,JUL-144,Teh Racik Original,Original,Shopee,11,3500,38500,3000,33000,500,5500,ramai
+17/7/2026,JUL-145,Teh Krampul,Original,Langsung,16,4500,72000,4300,68800,200,3200,ramai
+17/7/2026,JUL-146,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+17/7/2026,JUL-147,Es Jeruk,Original,Langsung,11,5000,55000,4000,44000,1000,11000,ramai
+17/7/2026,JUL-148,Es Jeruk,Original,Shopee,3,5000,15000,4000,12000,1000,3000,ramai
+17/7/2026,JUL-149,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,4,6000,24000,6000,24000,0,0,ramai
+17/7/2026,JUL-150,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/7/2026,JUL-151,Teh Racik Original,Original,Langsung,86,3500,301000,3000,258000,500,43000,ramai
+18/7/2026,JUL-152,Teh Racik Original,Original,Shopee,8,3500,28000,3000,24000,500,4000,ramai
+18/7/2026,JUL-153,Teh Krampul,Original,Langsung,14,4500,63000,4300,60200,200,2800,ramai
+18/7/2026,JUL-154,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+18/7/2026,JUL-155,Es Jeruk,Original,Langsung,10,5000,50000,4000,40000,1000,10000,ramai
+18/7/2026,JUL-156,Americano Coffee,Original,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+18/7/2026,JUL-157,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/7/2026,JUL-158,Pasionfruit Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+19/7/2026,JUL-159,Teh Racik Original,Original,Langsung,87,3500,304500,3000,261000,500,43500,ramai
+19/7/2026,JUL-160,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+19/7/2026,JUL-161,Teh Krampul,Original,Langsung,19,4500,85500,4300,81700,200,3800,ramai
+19/7/2026,JUL-162,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+19/7/2026,JUL-163,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+19/7/2026,JUL-164,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+19/7/2026,JUL-165,Apple Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+20/7/2026,JUL-166,Teh Racik Original,Original,Langsung,45,3500,157500,3000,135000,500,22500,ramai
+20/7/2026,JUL-167,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+20/7/2026,JUL-168,Teh Krampul,Original,Langsung,13,4500,58500,4300,55900,200,2600,ramai
+20/7/2026,JUL-169,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+20/7/2026,JUL-170,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+20/7/2026,JUL-171,Americano Coffee,Original,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+20/7/2026,JUL-172,Milo Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+21/7/2026,JUL-173,Teh Racik Original,Original,Langsung,36,3500,126000,3000,108000,500,18000,ramai
+21/7/2026,JUL-174,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+21/7/2026,JUL-175,Teh Krampul,Original,Langsung,14,4500,63000,4300,60200,200,2800,ramai
+21/7/2026,JUL-176,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+21/7/2026,JUL-177,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+21/7/2026,JUL-178,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+21/7/2026,JUL-179,Honeydew Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+22/7/2026,JUL-180,Teh Racik Original,Original,Langsung,58,3500,203000,3000,174000,500,29000,ramai
+22/7/2026,JUL-181,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+22/7/2026,JUL-182,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+22/7/2026,JUL-183,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+22/7/2026,JUL-184,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+22/7/2026,JUL-185,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+22/7/2026,JUL-186,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+23/7/2026,JUL-187,Teh Racik Original,Original,Langsung,38,3500,133000,3000,114000,500,19000,ramai
+23/7/2026,JUL-188,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+23/7/2026,JUL-189,Teh Krampul,Original,Langsung,9,4500,40500,4300,38700,200,1800,ramai
+23/7/2026,JUL-190,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+23/7/2026,JUL-191,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+23/7/2026,JUL-192,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+23/7/2026,JUL-193,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/7/2026,JUL-194,Teh Racik Original,Original,Langsung,83,3500,290500,3000,249000,500,41500,ramai
+24/7/2026,JUL-195,Teh Racik Original,Original,Shopee,11,3500,38500,3000,33000,500,5500,ramai
+24/7/2026,JUL-196,Teh Krampul,Original,Langsung,30,4500,135000,4300,129000,200,6000,ramai
+24/7/2026,JUL-197,Es Jeruk,Original,Langsung,17,5000,85000,4000,68000,1000,17000,ramai
+24/7/2026,JUL-198,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+24/7/2026,JUL-199,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+24/7/2026,JUL-200,Avocado Coffee,Coffee Series,Langsung,4,11000,44000,8000,32000,3000,12000,ramai
+25/7/2026,JUL-201,Teh Racik Original,Original,Langsung,90,3500,315000,3000,270000,500,45000,ramai
+25/7/2026,JUL-202,Teh Racik Original,Original,Shopee,14,3500,49000,3000,42000,500,7000,ramai
+25/7/2026,JUL-203,Teh Krampul,Original,Langsung,12,4500,54000,4300,51600,200,2400,ramai
+25/7/2026,JUL-204,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+25/7/2026,JUL-205,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+25/7/2026,JUL-206,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+25/7/2026,JUL-207,Blueberry Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+26/7/2026,JUL-208,Teh Racik Original,Original,Langsung,59,3500,206500,3000,177000,500,29500,ramai
+26/7/2026,JUL-209,Teh Racik Original,Original,Shopee,9,3500,31500,3000,27000,500,4500,ramai
+26/7/2026,JUL-210,Teh Krampul,Original,Langsung,18,4500,81000,4300,77400,200,3600,ramai
+26/7/2026,JUL-211,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+26/7/2026,JUL-212,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+26/7/2026,JUL-213,Americano Coffee,Original,Shopee,2,7000,14000,5000,10000,2000,4000,ramai
+26/7/2026,JUL-214,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+27/7/2026,JUL-215,Teh Racik Original,Original,Langsung,41,3500,143500,3000,123000,500,20500,ramai
+27/7/2026,JUL-216,Teh Racik Original,Original,Shopee,7,3500,24500,3000,21000,500,3500,ramai
+27/7/2026,JUL-217,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+27/7/2026,JUL-218,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+27/7/2026,JUL-219,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+27/7/2026,JUL-220,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+27/7/2026,JUL-221,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,3,6000,18000,6000,18000,0,0,ramai
+27/7/2026,JUL-222,Red Velvet,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+28/7/2026,JUL-223,Teh Racik Original,Original,Langsung,46,3500,161000,3000,138000,500,23000,ramai
+28/7/2026,JUL-224,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+28/7/2026,JUL-225,Teh Krampul,Original,Langsung,10,4500,45000,4300,43000,200,2000,ramai
+28/7/2026,JUL-226,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+28/7/2026,JUL-227,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+28/7/2026,JUL-228,Americano Coffee,Original,Shopee,1,7000,7000,5000,5000,2000,2000,ramai
+28/7/2026,JUL-229,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+29/7/2026,JUL-230,Teh Racik Original,Original,Langsung,59,3500,206500,3000,177000,500,29500,ramai
+29/7/2026,JUL-231,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+29/7/2026,JUL-232,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+29/7/2026,JUL-233,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+29/7/2026,JUL-234,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+29/7/2026,JUL-235,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+29/7/2026,JUL-236,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+30/7/2026,JUL-237,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+30/7/2026,JUL-238,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+30/7/2026,JUL-239,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+30/7/2026,JUL-240,Teh Krampul,Original,Shopee,3,4500,13500,4300,12900,200,600,ramai
+30/7/2026,JUL-241,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+30/7/2026,JUL-242,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+30/7/2026,JUL-243,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+30/7/2026,JUL-244,Pasionfruit Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+31/7/2026,JUL-245,Teh Racik Original,Original,Langsung,66,3500,231000,3000,198000,500,33000,ramai
+31/7/2026,JUL-246,Teh Racik Original,Original,Shopee,10,3500,35000,3000,30000,500,5000,ramai
+31/7/2026,JUL-247,Teh Krampul,Original,Langsung,25,4500,112500,4300,107500,200,5000,ramai
+31/7/2026,JUL-248,Teh Krampul,Original,Shopee,17,4500,76500,4300,73100,200,3400,ramai
+31/7/2026,JUL-249,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+31/7/2026,JUL-250,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+31/7/2026,JUL-251,Apple Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+31/7/2026,JUL-252,Sweet Taro,Sweet Creamy,Langsung,5,9000,45000,5500,27500,3500,17500,ramai
+1/8/2026,AGS-001,Teh Racik Original,Original,Langsung,69,3500,241500,3000,207000,500,34500,ramai
+1/8/2026,AGS-002,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+1/8/2026,AGS-003,Red Velvet Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+1/8/2026,AGS-004,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+1/8/2026,AGS-005,Coffee Latte,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+1/8/2026,AGS-006,Manggo Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+1/8/2026,AGS-007,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,3,6000,18000,6000,18000,0,0,ramai
+1/8/2026,AGS-008,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+2/8/2026,AGS-009,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+2/8/2026,AGS-010,Es Jeruk,Original,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+2/8/2026,AGS-011,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/8/2026,AGS-012,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/8/2026,AGS-013,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+2/8/2026,AGS-014,Manggo Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+2/8/2026,AGS-015,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+2/8/2026,AGS-016,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+3/8/2026,AGS-017,Teh Racik Original,Original,Langsung,61,3500,213500,3000,183000,500,30500,ramai
+3/8/2026,AGS-018,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+3/8/2026,AGS-019,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+3/8/2026,AGS-020,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+3/8/2026,AGS-021,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+3/8/2026,AGS-022,Teh Krampul,Original,Langsung,15,4500,67500,4300,64500,200,3000,ramai
+3/8/2026,AGS-023,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/8/2026,AGS-024,Teh Racik Original,Original,Langsung,41,3500,143500,3000,123000,500,20500,ramai
+4/8/2026,AGS-025,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/8/2026,AGS-026,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/8/2026,AGS-027,Chocolate Hazelnut,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+4/8/2026,AGS-028,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/8/2026,AGS-029,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+4/8/2026,AGS-030,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+5/8/2026,AGS-031,Teh Racik Original,Original,Langsung,68,3500,238000,3000,204000,500,34000,ramai
+5/8/2026,AGS-032,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+5/8/2026,AGS-033,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+5/8/2026,AGS-034,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+5/8/2026,AGS-035,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+5/8/2026,AGS-036,Lychee Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+6/8/2026,AGS-037,Teh Racik Original,Original,Langsung,32,3500,112000,3000,96000,500,16000,ramai
+6/8/2026,AGS-038,Es Jeruk,Original,Langsung,11,5000,55000,4000,44000,1000,11000,ramai
+6/8/2026,AGS-039,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+6/8/2026,AGS-040,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+6/8/2026,AGS-041,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+7/8/2026,AGS-042,Teh Racik Original,Original,Langsung,32,3500,112000,3000,96000,500,16000,ramai
+7/8/2026,AGS-043,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+7/8/2026,AGS-044,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+7/8/2026,AGS-045,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+7/8/2026,AGS-046,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+7/8/2026,AGS-047,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+7/8/2026,AGS-048,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+8/8/2026,AGS-049,Teh Racik Original,Original,Langsung,57,3500,199500,3000,171000,500,28500,ramai
+8/8/2026,AGS-050,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+8/8/2026,AGS-051,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+8/8/2026,AGS-052,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+8/8/2026,AGS-053,Chocolate Hazelnut,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+8/8/2026,AGS-054,Hazelnut Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+8/8/2026,AGS-055,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+8/8/2026,AGS-056,Caramel Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+8/8/2026,AGS-057,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+8/8/2026,AGS-058,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+8/8/2026,AGS-059,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+8/8/2026,AGS-060,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+8/8/2026,AGS-061,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+9/8/2026,AGS-062,Teh Racik Original,Original,Langsung,58,3500,203000,3000,174000,500,29000,ramai
+9/8/2026,AGS-063,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+9/8/2026,AGS-064,Cappucino Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+9/8/2026,AGS-065,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/8/2026,AGS-066,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/8/2026,AGS-067,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+9/8/2026,AGS-068,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/8/2026,AGS-069,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+9/8/2026,AGS-070,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+9/8/2026,AGS-071,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+9/8/2026,AGS-072,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+10/8/2026,AGS-073,Teh Racik Original,Original,Langsung,29,3500,101500,3000,87000,500,14500,ramai
+10/8/2026,AGS-074,Teh Racik Original,Original,Langsung,8,3500,28000,3000,24000,500,4000,ramai
+10/8/2026,AGS-075,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+10/8/2026,AGS-076,Cappucino,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+10/8/2026,AGS-077,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+10/8/2026,AGS-078,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+10/8/2026,AGS-079,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+10/8/2026,AGS-080,Lychee Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+10/8/2026,AGS-081,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/8/2026,AGS-082,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+11/8/2026,AGS-083,Teh Racik Original,Original,Langsung,38,3500,133000,3000,114000,500,19000,ramai
+11/8/2026,AGS-084,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+11/8/2026,AGS-085,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+11/8/2026,AGS-086,Cookies & Cream,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+11/8/2026,AGS-087,Avocado Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+11/8/2026,AGS-088,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+11/8/2026,AGS-089,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+11/8/2026,AGS-090,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+11/8/2026,AGS-091,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+12/8/2026,AGS-092,Teh Racik Original,Original,Langsung,51,3500,178500,3000,153000,500,25500,ramai
+12/8/2026,AGS-093,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+12/8/2026,AGS-094,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/8/2026,AGS-095,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+12/8/2026,AGS-096,Sweet Taro,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+12/8/2026,AGS-097,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+12/8/2026,AGS-098,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/8/2026,AGS-099,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+12/8/2026,AGS-100,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+13/8/2026,AGS-101,Teh Racik Original,Original,Langsung,77,3500,269500,3000,231000,500,38500,ramai
+13/8/2026,AGS-102,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+13/8/2026,AGS-103,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+13/8/2026,AGS-104,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+13/8/2026,AGS-105,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+14/8/2026,AGS-106,Teh Racik Original,Original,Langsung,87,3500,304500,3000,261000,500,43500,ramai
+14/8/2026,AGS-107,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+14/8/2026,AGS-108,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+14/8/2026,AGS-109,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+14/8/2026,AGS-110,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+14/8/2026,AGS-111,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+14/8/2026,AGS-112,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+14/8/2026,AGS-113,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+15/8/2026,AGS-114,Teh Racik Original,Original,Langsung,37,3500,129500,3000,111000,500,18500,ramai
+15/8/2026,AGS-115,Teh Racik Original,Original,Shopee,6,3500,21000,3000,18000,500,3000,ramai
+15/8/2026,AGS-116,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+15/8/2026,AGS-117,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+15/8/2026,AGS-118,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+15/8/2026,AGS-119,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/8/2026,AGS-120,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/8/2026,AGS-121,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+16/8/2026,AGS-122,Teh Racik Original,Original,Langsung,58,3500,203000,3000,174000,500,29000,ramai
+16/8/2026,AGS-123,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+16/8/2026,AGS-124,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+16/8/2026,AGS-125,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/8/2026,AGS-126,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/8/2026,AGS-127,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/8/2026,AGS-128,Teh Krampul,Original,Langsung,18,4500,81000,4300,77400,200,3600,ramai
+16/8/2026,AGS-129,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+16/8/2026,AGS-130,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+16/8/2026,AGS-131,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+16/8/2026,AGS-132,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+16/8/2026,AGS-133,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+17/8/2026,AGS-134,Teh Racik Original,Original,Langsung,69,3500,241500,3000,207000,500,34500,ramai
+17/8/2026,AGS-135,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+17/8/2026,AGS-136,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/8/2026,AGS-137,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+17/8/2026,AGS-138,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+17/8/2026,AGS-139,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+17/8/2026,AGS-140,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/8/2026,AGS-141,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+17/8/2026,AGS-142,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/8/2026,AGS-143,Coffee Latte,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+17/8/2026,AGS-144,Teh Krampul,Original,Langsung,6,4500,27000,4300,25800,200,1200,ramai
+17/8/2026,AGS-145,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+17/8/2026,AGS-146,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+17/8/2026,AGS-147,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+18/8/2026,AGS-148,Teh Racik Original,Original,Langsung,38,3500,133000,3000,114000,500,19000,ramai
+18/8/2026,AGS-149,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+18/8/2026,AGS-150,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/8/2026,AGS-151,Cappucino Macchiato,Macchiato Series,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+18/8/2026,AGS-152,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+18/8/2026,AGS-153,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/8/2026,AGS-154,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/8/2026,AGS-155,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+18/8/2026,AGS-156,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+18/8/2026,AGS-157,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/8/2026,AGS-158,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/8/2026,AGS-159,Teh Racik Original,Original,Langsung,34,3500,119000,3000,102000,500,17000,ramai
+19/8/2026,AGS-160,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+19/8/2026,AGS-161,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+19/8/2026,AGS-162,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+19/8/2026,AGS-163,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/8/2026,AGS-164,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+19/8/2026,AGS-165,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+20/8/2026,AGS-166,Teh Racik Original,Original,Langsung,26,3500,91000,3000,78000,500,13000,ramai
+20/8/2026,AGS-167,Es Jeruk,Original,Shopee,7,5000,35000,4000,28000,1000,7000,ramai
+20/8/2026,AGS-168,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/8/2026,AGS-169,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/8/2026,AGS-170,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+20/8/2026,AGS-171,Teh Krampul,Original,Langsung,9,4500,40500,4300,38700,200,1800,ramai
+20/8/2026,AGS-172,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+21/8/2026,AGS-173,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+21/8/2026,AGS-174,Teh Racik Original,Original,Shopee,5,3500,17500,3000,15000,500,2500,ramai
+21/8/2026,AGS-175,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+21/8/2026,AGS-176,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+21/8/2026,AGS-177,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+21/8/2026,AGS-178,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+21/8/2026,AGS-179,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+22/8/2026,AGS-180,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+22/8/2026,AGS-181,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+22/8/2026,AGS-182,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+22/8/2026,AGS-183,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+22/8/2026,AGS-184,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+22/8/2026,AGS-185,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+22/8/2026,AGS-186,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+23/8/2026,AGS-187,Teh Racik Original,Original,Langsung,64,3500,224000,3000,192000,500,32000,ramai
+23/8/2026,AGS-188,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+23/8/2026,AGS-189,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/8/2026,AGS-190,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+23/8/2026,AGS-191,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/8/2026,AGS-192,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/8/2026,AGS-193,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/8/2026,AGS-194,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+23/8/2026,AGS-195,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+23/8/2026,AGS-196,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+24/8/2026,AGS-197,Teh Racik Original,Original,Langsung,62,3500,217000,3000,186000,500,31000,ramai
+24/8/2026,AGS-198,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/8/2026,AGS-199,Red Velvet,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+24/8/2026,AGS-200,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+24/8/2026,AGS-201,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+24/8/2026,AGS-202,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+24/8/2026,AGS-203,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/8/2026,AGS-204,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+24/8/2026,AGS-205,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/8/2026,AGS-206,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+25/8/2026,AGS-207,Teh Racik Original,Original,Langsung,29,3500,101500,3000,87000,500,14500,ramai
+25/8/2026,AGS-208,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+25/8/2026,AGS-209,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+25/8/2026,AGS-210,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+25/8/2026,AGS-211,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+25/8/2026,AGS-212,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+26/8/2026,AGS-213,Teh Racik Original,Original,Langsung,35,3500,122500,3000,105000,500,17500,ramai
+26/8/2026,AGS-214,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+26/8/2026,AGS-215,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+26/8/2026,AGS-216,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+26/8/2026,AGS-217,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+26/8/2026,AGS-218,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+26/8/2026,AGS-219,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+27/8/2026,AGS-220,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+27/8/2026,AGS-221,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+27/8/2026,AGS-222,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+27/8/2026,AGS-223,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+27/8/2026,AGS-224,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+27/8/2026,AGS-225,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+27/8/2026,AGS-226,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+27/8/2026,AGS-227,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+27/8/2026,AGS-228,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+28/8/2026,AGS-229,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+28/8/2026,AGS-230,Teh Racik Original,Original,Langsung,2,3500,7000,3000,6000,500,1000,ramai
+28/8/2026,AGS-231,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+28/8/2026,AGS-232,Cappucino Boba Tapioka,Sweet Creamy,Langsung,2,11000,22000,7000,14000,4000,8000,ramai
+28/8/2026,AGS-233,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+28/8/2026,AGS-234,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+28/8/2026,AGS-235,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+29/8/2026,AGS-236,Teh Racik Original,Original,Langsung,30,3500,105000,3000,90000,500,15000,ramai
+29/8/2026,AGS-237,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+29/8/2026,AGS-238,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+29/8/2026,AGS-239,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+29/8/2026,AGS-240,Lychee Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+29/8/2026,AGS-241,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+29/8/2026,AGS-242,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+30/8/2026,AGS-243,Teh Racik Original,Original,Langsung,9,3500,31500,3000,27000,500,4500,ramai
+30/8/2026,AGS-244,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+30/8/2026,AGS-245,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+30/8/2026,AGS-246,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+30/8/2026,AGS-247,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+30/8/2026,AGS-248,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+31/8/2026,AGS-249,Teh Racik Original,Original,Langsung,46,3500,161000,3000,138000,500,23000,ramai
+31/8/2026,AGS-250,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+31/8/2026,AGS-251,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+31/8/2026,AGS-252,Es Jeruk,Original,Shopee,3,5000,15000,4000,12000,1000,3000,ramai
+31/8/2026,AGS-253,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+31/8/2026,AGS-254,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+31/8/2026,AGS-255,Cappucino Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+31/8/2026,AGS-256,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+31/8/2026,AGS-257,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+31/8/2026,AGS-258,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+31/8/2026,AGS-259,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+31/8/2026,AGS-260,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+1/9/2026,SEP-001,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+1/9/2026,SEP-002,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+1/9/2026,SEP-003,Es Jeruk,Original,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+1/9/2026,SEP-004,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+1/9/2026,SEP-005,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+1/9/2026,SEP-006,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+1/9/2026,SEP-007,Green Tea,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+1/9/2026,SEP-008,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+1/9/2026,SEP-009,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+2/9/2026,SEP-010,Teh Racik Original,Original,Langsung,46,3500,161000,3000,138000,500,23000,ramai
+2/9/2026,SEP-011,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+2/9/2026,SEP-012,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+2/9/2026,SEP-013,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+2/9/2026,SEP-014,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+2/9/2026,SEP-015,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+2/9/2026,SEP-016,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+2/9/2026,SEP-017,Teh Krampul Gula Stevia,Original,Langsung,4,6000,24000,6200,24800,-200,-800,ramai
+2/9/2026,SEP-018,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+3/9/2026,SEP-019,Teh Racik Original,Original,Langsung,24,3500,84000,3000,72000,500,12000,ramai
+3/9/2026,SEP-020,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+3/9/2026,SEP-021,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+3/9/2026,SEP-022,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+3/9/2026,SEP-023,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+3/9/2026,SEP-024,Cookies & Cream Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+3/9/2026,SEP-025,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+3/9/2026,SEP-026,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+3/9/2026,SEP-027,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/9/2026,SEP-028,Teh Racik Original,Original,Langsung,57,3500,199500,3000,171000,500,28500,ramai
+4/9/2026,SEP-029,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+4/9/2026,SEP-030,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+4/9/2026,SEP-031,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+4/9/2026,SEP-032,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+4/9/2026,SEP-033,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/9/2026,SEP-034,Teh Krampul,Original,Langsung,12,4500,54000,4300,51600,200,2400,ramai
+4/9/2026,SEP-035,Manggo Tea,Fruit Tea Series,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+4/9/2026,SEP-036,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+5/9/2026,SEP-037,Teh Racik Original,Original,Langsung,60,3500,210000,3000,180000,500,30000,ramai
+5/9/2026,SEP-038,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+5/9/2026,SEP-039,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+5/9/2026,SEP-040,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+5/9/2026,SEP-041,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+6/9/2026,SEP-042,Teh Racik Original,Original,Langsung,35,3500,122500,3000,105000,500,17500,ramai
+6/9/2026,SEP-043,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+6/9/2026,SEP-044,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+6/9/2026,SEP-045,Thai Tea,Sweet Creamy,Shopee,1,9000,9000,5500,5500,3500,3500,ramai
+6/9/2026,SEP-046,Red Velvet Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+6/9/2026,SEP-047,Cappucino Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+6/9/2026,SEP-048,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+6/9/2026,SEP-049,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+6/9/2026,SEP-050,Choco Macchiato Boba Tapioka,Macchiato Series,Langsung,1,13000,13000,8500,8500,4500,4500,ramai
+6/9/2026,SEP-051,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+6/9/2026,SEP-052,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+6/9/2026,SEP-053,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+6/9/2026,SEP-054,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+6/9/2026,SEP-055,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+6/9/2026,SEP-056,Summer Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+6/9/2026,SEP-057,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+7/9/2026,SEP-058,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,60,5000,300000,4000,240000,1000,60000,ramai
+7/9/2026,SEP-059,Teh Racik Original,Original,Shopee,3,3500,10500,3000,9000,500,1500,ramai
+7/9/2026,SEP-060,Es Jeruk,Original,Langsung,13,5000,65000,4000,52000,1000,13000,ramai
+7/9/2026,SEP-061,Es Jeruk,Original,Shopee,1,5000,5000,4000,4000,1000,1000,ramai
+7/9/2026,SEP-062,Thai Tea Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+7/9/2026,SEP-063,Happy Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+7/9/2026,SEP-064,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+7/9/2026,SEP-065,Milo Coffee Boba Tapioka,Coffee Series,Langsung,1,13000,13000,9500,9500,3500,3500,ramai
+7/9/2026,SEP-066,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/9/2026,SEP-067,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+7/9/2026,SEP-068,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+7/9/2026,SEP-069,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+7/9/2026,SEP-070,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+7/9/2026,SEP-071,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+8/9/2026,SEP-072,Teh Racik Original,Original,Langsung,51,3500,178500,3000,153000,500,25500,ramai
+8/9/2026,SEP-073,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+8/9/2026,SEP-074,Coffee Latte,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+8/9/2026,SEP-075,Caramel Coffee,Coffee Series,Shopee,1,11000,11000,8000,8000,3000,3000,ramai
+8/9/2026,SEP-076,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+8/9/2026,SEP-077,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+8/9/2026,SEP-078,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+8/9/2026,SEP-079,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+9/9/2026,SEP-080,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+9/9/2026,SEP-081,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+9/9/2026,SEP-082,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+9/9/2026,SEP-083,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+9/9/2026,SEP-084,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+9/9/2026,SEP-085,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+9/9/2026,SEP-086,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+9/9/2026,SEP-087,Cookies & Cream Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+9/9/2026,SEP-088,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+9/9/2026,SEP-089,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+9/9/2026,SEP-090,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/9/2026,SEP-091,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+10/9/2026,SEP-092,Es Jeruk,Original,Langsung,10,5000,50000,4000,40000,1000,10000,ramai
+10/9/2026,SEP-093,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+10/9/2026,SEP-094,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+10/9/2026,SEP-095,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+10/9/2026,SEP-096,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/9/2026,SEP-097,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+10/9/2026,SEP-098,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/9/2026,SEP-099,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+11/9/2026,SEP-100,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+11/9/2026,SEP-101,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+11/9/2026,SEP-102,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+11/9/2026,SEP-103,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+11/9/2026,SEP-104,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+11/9/2026,SEP-105,Red Velvet,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+11/9/2026,SEP-106,Chocolate Hazelnut,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+11/9/2026,SEP-107,Teh Krampul,Original,Langsung,6,4500,27000,4300,25800,200,1200,ramai
+11/9/2026,SEP-108,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+11/9/2026,SEP-109,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+12/9/2026,SEP-110,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+12/9/2026,SEP-111,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+12/9/2026,SEP-112,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/9/2026,SEP-113,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+12/9/2026,SEP-114,Coffee Latte,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+12/9/2026,SEP-115,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/9/2026,SEP-116,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+12/9/2026,SEP-117,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+12/9/2026,SEP-118,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+12/9/2026,SEP-119,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+12/9/2026,SEP-120,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+13/9/2026,SEP-121,Teh Racik Original,Original,Langsung,80,3500,280000,3000,240000,500,40000,ramai
+13/9/2026,SEP-122,Es Jeruk,Original,Langsung,10,5000,50000,4000,40000,1000,10000,ramai
+13/9/2026,SEP-123,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+13/9/2026,SEP-124,Taro Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+13/9/2026,SEP-125,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+13/9/2026,SEP-126,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+13/9/2026,SEP-127,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+13/9/2026,SEP-128,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+13/9/2026,SEP-129,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+13/9/2026,SEP-130,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+13/9/2026,SEP-131,Ocean Tears,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+14/9/2026,SEP-132,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+14/9/2026,SEP-133,Teh Krampul Gula Stevia,Original,Langsung,9,6000,54000,6200,55800,-200,-1800,ramai
+14/9/2026,SEP-134,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+14/9/2026,SEP-135,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+14/9/2026,SEP-136,Teh Krampul,Original,Langsung,10,4500,45000,4300,43000,200,2000,ramai
+14/9/2026,SEP-137,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+14/9/2026,SEP-138,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+14/9/2026,SEP-139,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+15/9/2026,SEP-140,Teh Racik Original,Original,Langsung,47,3500,164500,3000,141000,500,23500,ramai
+15/9/2026,SEP-141,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+15/9/2026,SEP-142,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+15/9/2026,SEP-143,Es Jeruk,Original,Shopee,2,5000,10000,4000,8000,1000,2000,ramai
+15/9/2026,SEP-144,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+15/9/2026,SEP-145,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+15/9/2026,SEP-146,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+15/9/2026,SEP-147,Teh Krampul,Original,Langsung,6,4500,27000,4300,25800,200,1200,ramai
+15/9/2026,SEP-148,Teh Krampul,Original,Shopee,2,4500,9000,4300,8600,200,400,ramai
+15/9/2026,SEP-149,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+16/9/2026,SEP-150,Teh Racik Original,Original,Langsung,54,3500,189000,3000,162000,500,27000,ramai
+16/9/2026,SEP-151,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+16/9/2026,SEP-152,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/9/2026,SEP-153,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+16/9/2026,SEP-154,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+17/9/2026,SEP-155,Teh Racik Original,Original,Langsung,55,3500,192500,3000,165000,500,27500,ramai
+17/9/2026,SEP-156,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+17/9/2026,SEP-157,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/9/2026,SEP-158,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+17/9/2026,SEP-159,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+17/9/2026,SEP-160,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+18/9/2026,SEP-161,Teh Racik Original,Original,Langsung,60,3500,210000,3000,180000,500,30000,ramai
+18/9/2026,SEP-162,Teh Racik Original,Original,Shopee,1,3500,3500,3000,3000,500,500,ramai
+18/9/2026,SEP-163,Es Jeruk,Original,Langsung,12,5000,60000,4000,48000,1000,12000,ramai
+18/9/2026,SEP-164,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+18/9/2026,SEP-165,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+18/9/2026,SEP-166,Cappucino Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+18/9/2026,SEP-167,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/9/2026,SEP-168,Green Tea Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+18/9/2026,SEP-169,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+18/9/2026,SEP-170,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+18/9/2026,SEP-171,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/9/2026,SEP-172,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+19/9/2026,SEP-173,Teh Racik Original,Original,Langsung,28,3500,98000,3000,84000,500,14000,ramai
+19/9/2026,SEP-174,Teh Racik Original,Original,Shopee,2,3500,7000,3000,6000,500,1000,ramai
+19/9/2026,SEP-175,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+19/9/2026,SEP-176,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+19/9/2026,SEP-177,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+19/9/2026,SEP-178,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+19/9/2026,SEP-179,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+20/9/2026,SEP-180,Teh Racik Original,Original,Langsung,34,3500,119000,3000,102000,500,17000,ramai
+20/9/2026,SEP-181,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+20/9/2026,SEP-182,Teh Tarik,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+20/9/2026,SEP-183,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+20/9/2026,SEP-184,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+20/9/2026,SEP-185,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/9/2026,SEP-186,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+20/9/2026,SEP-187,Lychee Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+21/9/2026,SEP-188,Teh Racik Original,Original,Langsung,61,3500,213500,3000,183000,500,30500,ramai
+21/9/2026,SEP-189,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+21/9/2026,SEP-190,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+21/9/2026,SEP-191,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+21/9/2026,SEP-192,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+21/9/2026,SEP-193,Cookies & Cream Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+21/9/2026,SEP-194,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+21/9/2026,SEP-195,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+21/9/2026,SEP-196,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+21/9/2026,SEP-197,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+21/9/2026,SEP-198,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+22/9/2026,SEP-199,Teh Racik Original,Original,Langsung,45,3500,157500,3000,135000,500,22500,ramai
+22/9/2026,SEP-200,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+22/9/2026,SEP-201,Cookies & Cream Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+22/9/2026,SEP-202,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+22/9/2026,SEP-203,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+22/9/2026,SEP-204,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+22/9/2026,SEP-205,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+22/9/2026,SEP-206,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+23/9/2026,SEP-207,Teh Racik Original,Original,Langsung,64,3500,224000,3000,192000,500,32000,ramai
+23/9/2026,SEP-208,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+23/9/2026,SEP-209,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/9/2026,SEP-210,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/9/2026,SEP-211,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+23/9/2026,SEP-212,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/9/2026,SEP-213,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+23/9/2026,SEP-214,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+23/9/2026,SEP-215,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/9/2026,SEP-216,Teh Racik Original,Original,Langsung,44,3500,154000,3000,132000,500,22000,ramai
+24/9/2026,SEP-217,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+24/9/2026,SEP-218,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/9/2026,SEP-219,Chocolate Hazelnut Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+24/9/2026,SEP-220,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+24/9/2026,SEP-221,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+24/9/2026,SEP-222,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+25/9/2026,SEP-223,Teh Racik Original,Original,Langsung,71,3500,248500,3000,213000,500,35500,ramai
+25/9/2026,SEP-224,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+25/9/2026,SEP-225,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+25/9/2026,SEP-226,Cookies & Cream Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+25/9/2026,SEP-227,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+25/9/2026,SEP-228,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+25/9/2026,SEP-229,Green Tea Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+25/9/2026,SEP-230,Caramel Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+25/9/2026,SEP-231,Teh Krampul,Original,Langsung,8,4500,36000,4300,34400,200,1600,ramai
+25/9/2026,SEP-232,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+25/9/2026,SEP-233,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+26/9/2026,SEP-234,Teh Racik Original,Original,Langsung,52,3500,182000,3000,156000,500,26000,ramai
+26/9/2026,SEP-235,Es Jeruk,Original,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+26/9/2026,SEP-236,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+26/9/2026,SEP-237,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+26/9/2026,SEP-238,Cappucino,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+26/9/2026,SEP-239,Avocado Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+26/9/2026,SEP-240,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+26/9/2026,SEP-241,Choco Macchiato Boba Tapioka,Macchiato Series,Langsung,1,13000,13000,8500,8500,4500,4500,ramai
+26/9/2026,SEP-242,Teh Krampul,Original,Langsung,7,4500,31500,4300,30100,200,1400,ramai
+26/9/2026,SEP-243,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+26/9/2026,SEP-244,Teh Bunga Telang,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+26/9/2026,SEP-245,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+28/9/2026,SEP-246,Teh Racik Original,Original,Langsung,47,3500,164500,3000,141000,500,23500,ramai
+28/9/2026,SEP-247,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+28/9/2026,SEP-248,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+28/9/2026,SEP-249,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+28/9/2026,SEP-250,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+28/9/2026,SEP-251,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+28/9/2026,SEP-252,Teh Racik Gula Stevia,Original,Langsung,1,5500,5500,5000,5000,500,500,ramai
+28/9/2026,SEP-253,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+28/9/2026,SEP-254,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+29/9/2026,SEP-255,Teh Racik Original,Original,Langsung,64,3500,224000,3000,192000,500,32000,ramai
+30/9/2026,SEP-256,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+30/9/2026,SEP-257,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+30/9/2026,SEP-258,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+30/9/2026,SEP-259,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+30/9/2026,SEP-260,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+30/9/2026,SEP-261,Teh Tarik,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+30/9/2026,SEP-262,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+30/9/2026,SEP-263,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+30/9/2026,SEP-264,Teh Racik Original,Original,Langsung,41,3500,143500,3000,123000,500,20500,ramai
+30/9/2026,SEP-265,Es Jeruk,Original,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+30/9/2026,SEP-266,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+30/9/2026,SEP-267,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+30/9/2026,SEP-268,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+30/9/2026,SEP-269,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+30/9/2026,SEP-270,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+1/10/2026,OKT-001,Teh Racik Original,Original,Langsung,53,3500,185500,3000,159000,500,26500,ramai
+1/10/2026,OKT-002,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+1/10/2026,OKT-003,Americano Coffee,Original,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+1/10/2026,OKT-004,Sweet Taro,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+1/10/2026,OKT-005,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+1/10/2026,OKT-006,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+1/10/2026,OKT-007,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+1/10/2026,OKT-008,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,6,6000,36000,6000,36000,0,0,ramai
+2/10/2026,OKT-009,Teh Racik Original,Original,Langsung,70,3500,245000,3000,210000,500,35000,ramai
+2/10/2026,OKT-010,Es Jeruk,Original,Langsung,13,5000,65000,4000,52000,1000,13000,ramai
+2/10/2026,OKT-011,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+2/10/2026,OKT-012,Milo Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+2/10/2026,OKT-013,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+2/10/2026,OKT-014,Thai Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+2/10/2026,OKT-015,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+2/10/2026,OKT-016,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+2/10/2026,OKT-017,Stroberry Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+2/10/2026,OKT-018,Lychee Tea,Fruit Tea Series,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+2/10/2026,OKT-019,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+2/10/2026,OKT-020,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+3/10/2026,OKT-021,Teh Racik Original,Original,Langsung,68,3500,238000,3000,204000,500,34000,ramai
+3/10/2026,OKT-022,Teh Racik Original,Original,Shopee,13,3500,45500,3000,39000,500,6500,ramai
+3/10/2026,OKT-023,Es Jeruk,Original,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+3/10/2026,OKT-024,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+3/10/2026,OKT-025,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+3/10/2026,OKT-026,Teh Krampul,Original,Shopee,1,4500,4500,4300,4300,200,200,ramai
+3/10/2026,OKT-027,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+4/10/2026,OKT-028,Teh Racik Original,Original,Langsung,57,3500,199500,3000,171000,500,28500,ramai
+4/10/2026,OKT-029,Es Jeruk,Original,Langsung,13,5000,65000,4000,52000,1000,13000,ramai
+4/10/2026,OKT-030,Green Tea,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+4/10/2026,OKT-031,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/10/2026,OKT-032,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+4/10/2026,OKT-033,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+4/10/2026,OKT-034,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/10/2026,OKT-035,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+4/10/2026,OKT-036,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+4/10/2026,OKT-037,Teh Krampul Gula Stevia,Original,Langsung,6,6000,36000,6200,37200,-200,-1200,ramai
+5/10/2026,OKT-038,Teh Racik Original,Original,Langsung,61,3500,213500,3000,183000,500,30500,ramai
+5/10/2026,OKT-039,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+5/10/2026,OKT-040,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+5/10/2026,OKT-041,Caramel Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+5/10/2026,OKT-042,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+5/10/2026,OKT-043,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,2,6000,12000,6000,12000,0,0,ramai
+5/10/2026,OKT-044,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+5/10/2026,OKT-045,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+6/10/2026,OKT-046,Teh Racik Original,Original,Langsung,33,3500,115500,3000,99000,500,16500,ramai
+6/10/2026,OKT-047,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+6/10/2026,OKT-048,Caramel Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+6/10/2026,OKT-049,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+6/10/2026,OKT-050,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+6/10/2026,OKT-051,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+6/10/2026,OKT-052,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+6/10/2026,OKT-053,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+6/10/2026,OKT-054,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/10/2026,OKT-055,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+7/10/2026,OKT-056,Es Jeruk,Original,Langsung,19,5000,95000,4000,76000,1000,19000,ramai
+7/10/2026,OKT-057,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+7/10/2026,OKT-058,Americano Coffee,Original,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+7/10/2026,OKT-059,Stroberry Tea,Fruit Tea Series,Langsung,5,7000,35000,5000,25000,2000,10000,ramai
+7/10/2026,OKT-060,Teh Bunga Rosella,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+7/10/2026,OKT-061,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+7/10/2026,OKT-062,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,4,6000,24000,6000,24000,0,0,ramai
+8/10/2026,OKT-063,Teh Racik Original,Original,Langsung,45,3500,157500,3000,135000,500,22500,ramai
+8/10/2026,OKT-064,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+8/10/2026,OKT-065,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+8/10/2026,OKT-066,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+8/10/2026,OKT-067,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+8/10/2026,OKT-068,Sweet Taro,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+8/10/2026,OKT-069,Pasionfruit Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+8/10/2026,OKT-070,Teh Krampul Gula Stevia,Original,Langsung,2,6000,12000,6200,12400,-200,-400,ramai
+8/10/2026,OKT-071,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+9/10/2026,OKT-072,Teh Racik Original,Original,Langsung,47,3500,164500,3000,141000,500,23500,ramai
+9/10/2026,OKT-073,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+9/10/2026,OKT-074,Coffee Latte,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+9/10/2026,OKT-075,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+9/10/2026,OKT-076,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+9/10/2026,OKT-077,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+9/10/2026,OKT-078,Pasionfruit Tea,Fruit Tea Series,Langsung,6,7000,42000,5000,30000,2000,12000,ramai
+9/10/2026,OKT-079,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+9/10/2026,OKT-080,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+10/10/2026,OKT-081,Teh Racik Original,Original,Langsung,62,3500,217000,3000,186000,500,31000,ramai
+10/10/2026,OKT-082,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+10/10/2026,OKT-083,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+10/10/2026,OKT-084,Hazelnut Coffee,Coffee Series,Langsung,2,11000,22000,8000,16000,3000,6000,ramai
+10/10/2026,OKT-085,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+10/10/2026,OKT-086,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+10/10/2026,OKT-087,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+11/10/2026,OKT-088,Teh Racik Original,Original,Langsung,51,3500,178500,3000,153000,500,25500,ramai
+11/10/2026,OKT-089,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+11/10/2026,OKT-090,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+11/10/2026,OKT-091,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+11/10/2026,OKT-092,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+11/10/2026,OKT-093,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+11/10/2026,OKT-094,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+12/10/2026,OKT-095,Teh Racik Original,Original,Langsung,16,3500,56000,3000,48000,500,8000,ramai
+12/10/2026,OKT-096,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+12/10/2026,OKT-097,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+12/10/2026,OKT-098,Pasionfruit Tea,Fruit Tea Series,Langsung,3,7000,21000,5000,15000,2000,6000,ramai
+12/10/2026,OKT-099,Teh Racik Gula Stevia,Original,Langsung,2,5500,11000,5000,10000,500,1000,ramai
+12/10/2026,OKT-100,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+13/10/2026,OKT-101,Teh Racik Original,Original,Langsung,60,3500,210000,3000,180000,500,30000,ramai
+13/10/2026,OKT-102,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+13/10/2026,OKT-103,Teh Krampul Gula Stevia,Original,Langsung,7,6000,42000,6200,43400,-200,-1400,ramai
+14/10/2026,OKT-104,Teh Racik Original,Original,Langsung,32,3500,112000,3000,96000,500,16000,ramai
+14/10/2026,OKT-105,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+14/10/2026,OKT-106,Cappucino,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+14/10/2026,OKT-107,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+14/10/2026,OKT-108,Coffee Latte Boba Tapioka,Coffee Series,Langsung,2,13000,26000,9500,19000,3500,7000,ramai
+14/10/2026,OKT-109,Teh Krampul,Original,Langsung,5,4500,22500,4300,21500,200,1000,ramai
+14/10/2026,OKT-110,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+14/10/2026,OKT-111,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+14/10/2026,OKT-112,Lychee Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+15/10/2026,OKT-113,Teh Racik Original,Original,Langsung,36,3500,126000,3000,108000,500,18000,ramai
+15/10/2026,OKT-114,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+15/10/2026,OKT-115,Thai Tea Boba Tapioka,Sweet Creamy,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+15/10/2026,OKT-116,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+15/10/2026,OKT-117,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+15/10/2026,OKT-118,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+15/10/2026,OKT-119,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+15/10/2026,OKT-120,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+15/10/2026,OKT-121,Teh Racik Gula Stevia,Original,Langsung,1,5500,5500,5000,5000,500,500,ramai
+15/10/2026,OKT-122,Pasionfruit Tea,Fruit Tea Series,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+16/10/2026,OKT-123,Teh Racik Original,Original,Langsung,46,3500,161000,3000,138000,500,23000,ramai
+16/10/2026,OKT-124,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+16/10/2026,OKT-125,Es Jeruk,Original,Shopee,4,5000,20000,4000,16000,1000,4000,ramai
+16/10/2026,OKT-126,Caramel Coffee,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+16/10/2026,OKT-127,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+16/10/2026,OKT-128,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+16/10/2026,OKT-129,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+16/10/2026,OKT-130,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+16/10/2026,OKT-131,Teh Krampul Gula Stevia,Original,Langsung,1,6000,6000,6200,6200,-200,-200,ramai
+17/10/2026,OKT-132,Teh Racik Original,Original,Langsung,81,3500,283500,3000,243000,500,40500,ramai
+17/10/2026,OKT-133,Es Jeruk,Original,Langsung,18,5000,90000,4000,72000,1000,18000,ramai
+17/10/2026,OKT-134,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+17/10/2026,OKT-135,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+17/10/2026,OKT-136,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+17/10/2026,OKT-137,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+17/10/2026,OKT-138,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+17/10/2026,OKT-139,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,12,6000,72000,6000,72000,0,0,ramai
+17/10/2026,OKT-140,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Shopee,7,6000,42000,6000,42000,0,0,ramai
+17/10/2026,OKT-141,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+18/10/2026,OKT-142,Teh Racik Original,Original,Langsung,86,3500,301000,3000,258000,500,43000,ramai
+18/10/2026,OKT-143,Es Jeruk,Original,Langsung,12,5000,60000,4000,48000,1000,12000,ramai
+18/10/2026,OKT-144,Chocolate Hazelnut,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+18/10/2026,OKT-145,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+18/10/2026,OKT-146,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+18/10/2026,OKT-147,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/10/2026,OKT-148,Sweet Taro,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/10/2026,OKT-149,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+18/10/2026,OKT-150,Teh Krampul,Original,Langsung,11,4500,49500,4300,47300,200,2200,ramai
+18/10/2026,OKT-151,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+18/10/2026,OKT-152,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+18/10/2026,OKT-153,Pasionfruit Tea,Fruit Tea Series,Shopee,2,7000,14000,5000,10000,2000,4000,ramai
+19/10/2026,OKT-154,Teh Racik Original,Original,Langsung,48,3500,168000,3000,144000,500,24000,ramai
+19/10/2026,OKT-155,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+19/10/2026,OKT-156,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+19/10/2026,OKT-157,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+19/10/2026,OKT-158,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+19/10/2026,OKT-159,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+19/10/2026,OKT-160,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+19/10/2026,OKT-161,Pasionfruit Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+20/10/2026,OKT-162,Teh Racik Original,Original,Langsung,63,3500,220500,3000,189000,500,31500,ramai
+20/10/2026,OKT-163,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+20/10/2026,OKT-164,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+20/10/2026,OKT-165,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+20/10/2026,OKT-166,Thai Tea,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+20/10/2026,OKT-167,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+20/10/2026,OKT-168,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,3,5000,15000,4000,12000,1000,3000,ramai
+21/10/2026,OKT-169,Teh Racik Original,Original,Langsung,47,3500,164500,3000,141000,500,23500,ramai
+21/10/2026,OKT-170,Es Jeruk,Original,Langsung,14,5000,70000,4000,56000,1000,14000,ramai
+21/10/2026,OKT-171,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+21/10/2026,OKT-172,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+21/10/2026,OKT-173,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+21/10/2026,OKT-174,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,10,6000,60000,6000,60000,0,0,ramai
+21/10/2026,OKT-175,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+21/10/2026,OKT-176,Manggo Soda,Soda Series,Langsung,1,10000,10000,9000,9000,1000,1000,ramai
+22/10/2026,OKT-177,Teh Racik Original,Original,Langsung,40,3500,140000,3000,120000,500,20000,ramai
+22/10/2026,OKT-178,Es Jeruk,Original,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+22/10/2026,OKT-179,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+23/10/2026,OKT-180,Teh Racik Original,Original,Langsung,66,3500,231000,3000,198000,500,33000,ramai
+23/10/2026,OKT-181,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+23/10/2026,OKT-182,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/10/2026,OKT-183,Cappucino,Sweet Creamy,Langsung,3,9000,27000,5500,16500,3500,10500,ramai
+23/10/2026,OKT-184,Caramel Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/10/2026,OKT-185,Cappucino Macchiato Boba Tapioka,Macchiato Series,Langsung,1,13000,13000,8500,8500,4500,4500,ramai
+23/10/2026,OKT-186,Sweet Taro,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+23/10/2026,OKT-187,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+23/10/2026,OKT-188,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/10/2026,OKT-189,Hazelnut Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/10/2026,OKT-190,Avocado Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+23/10/2026,OKT-191,Teh Krampul,Original,Langsung,2,4500,9000,4300,8600,200,400,ramai
+23/10/2026,OKT-192,Manggo Tea,Fruit Tea Series,Langsung,4,7000,28000,5000,20000,2000,8000,ramai
+23/10/2026,OKT-193,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,8,5000,40000,4000,32000,1000,8000,ramai
+24/10/2026,OKT-194,Teh Racik Original,Original,Langsung,55,3500,192500,3000,165000,500,27500,ramai
+24/10/2026,OKT-195,Es Jeruk,Original,Langsung,17,5000,85000,4000,68000,1000,17000,ramai
+24/10/2026,OKT-196,Cookies & Cream,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+24/10/2026,OKT-197,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/10/2026,OKT-198,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+24/10/2026,OKT-199,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+24/10/2026,OKT-200,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+25/10/2026,OKT-201,Teh Racik Original,Original,Langsung,66,3500,231000,3000,198000,500,33000,ramai
+25/10/2026,OKT-202,Es Jeruk,Original,Langsung,6,5000,30000,4000,24000,1000,6000,ramai
+25/10/2026,OKT-203,Cappucino Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+25/10/2026,OKT-204,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+25/10/2026,OKT-205,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+25/10/2026,OKT-206,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+25/10/2026,OKT-207,Americano Coffee,Original,Langsung,2,7000,14000,5000,10000,2000,4000,ramai
+25/10/2026,OKT-208,Chocolate Hazelnut,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+25/10/2026,OKT-209,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+25/10/2026,OKT-210,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+25/10/2026,OKT-211,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,4,5000,20000,4000,16000,1000,4000,ramai
+25/10/2026,OKT-212,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+25/10/2026,OKT-213,Stroberry Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+26/10/2026,OKT-214,Teh Racik Original,Original,Langsung,42,3500,147000,3000,126000,500,21000,ramai
+26/10/2026,OKT-215,Es Jeruk,Original,Langsung,9,5000,45000,4000,36000,1000,9000,ramai
+26/10/2026,OKT-216,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+26/10/2026,OKT-217,Coffee Latte,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+26/10/2026,OKT-218,Thai Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+26/10/2026,OKT-219,Teh Krampul,Original,Langsung,3,4500,13500,4300,12900,200,600,ramai
+26/10/2026,OKT-220,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+27/10/2026,OKT-221,Teh Racik Original,Original,Langsung,25,3500,87500,3000,75000,500,12500,ramai
+27/10/2026,OKT-222,Es Jeruk,Original,Langsung,7,5000,35000,4000,28000,1000,7000,ramai
+27/10/2026,OKT-223,Cappucino,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+27/10/2026,OKT-224,Choco Macchiato,Macchiato Series,Langsung,1,11000,11000,7000,7000,4000,4000,ramai
+27/10/2026,OKT-225,Cookies & Cream,Sweet Creamy,Langsung,2,9000,18000,5500,11000,3500,7000,ramai
+27/10/2026,OKT-226,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+27/10/2026,OKT-227,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+27/10/2026,OKT-228,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+27/10/2026,OKT-229,Teh Krampul Bunga Telang,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+27/10/2026,OKT-230,Pasionfruit Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+28/10/2026,OKT-231,Teh Racik Original,Original,Langsung,17,3500,59500,3000,51000,500,8500,ramai
+28/10/2026,OKT-232,Es Jeruk,Original,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
+28/10/2026,OKT-233,Green Tea,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+28/10/2026,OKT-234,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+28/10/2026,OKT-235,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+29/10/2026,OKT-236,Teh Racik Original,Original,Langsung,31,3500,108500,3000,93000,500,15500,ramai
+29/10/2026,OKT-237,Es Jeruk,Original,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+29/10/2026,OKT-238,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+29/10/2026,OKT-239,Teh Krampul,Original,Langsung,4,4500,18000,4300,17200,200,800,ramai
+29/10/2026,OKT-240,Manggo Tea,Fruit Tea Series,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+30/10/2026,OKT-241,Teh Racik Original,Original,Langsung,29,3500,101500,3000,87000,500,14500,ramai
+30/10/2026,OKT-242,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+30/10/2026,OKT-243,Milo Coffee,Coffee Series,Langsung,1,11000,11000,8000,8000,3000,3000,ramai
+30/10/2026,OKT-244,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+30/10/2026,OKT-245,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+30/10/2026,OKT-246,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,2,5000,10000,4000,8000,1000,2000,ramai
+31/10/2026,OKT-247,Teh Racik Original,Original,Langsung,37,3500,129500,3000,111000,500,18500,ramai
+31/10/2026,OKT-248,Es Jeruk,Original,Langsung,5,5000,25000,4000,20000,1000,5000,ramai
+31/10/2026,OKT-249,Cappucino,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+31/10/2026,OKT-250,Coffee Latte,Coffee Series,Langsung,3,11000,33000,8000,24000,3000,9000,ramai
+31/10/2026,OKT-251,Americano Coffee,Original,Langsung,1,7000,7000,5000,5000,2000,2000,ramai
+31/10/2026,OKT-252,Chocolate Hazelnut,Sweet Creamy,Langsung,1,9000,9000,5500,5500,3500,3500,ramai
+31/10/2026,OKT-253,Teh Krampul,Original,Langsung,1,4500,4500,4300,4300,200,200,ramai
+31/10/2026,OKT-254,Teh Hijau Lemongrass,Ndheso Tea Aromatik Series,Langsung,1,6000,6000,6000,6000,0,0,ramai
+31/10/2026,OKT-255,Lychee Tea,Fruit Tea Series,Langsung,10,7000,70000,5000,50000,2000,20000,ramai
+31/10/2026,OKT-256,Teh Hijau,Ndheso Tea Aromatik Series,Langsung,1,5000,5000,4000,4000,1000,1000,ramai
